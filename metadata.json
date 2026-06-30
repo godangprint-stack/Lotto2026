@@ -1,0 +1,6 @@
+{
+  "name": "Thai Lottery Stats Card",
+  "description": "เครื่องมือวิเคราะห์สถิติหวยไทยย้อนหลัง 33 ปี พร้อมการแสดงผลสถิติตัวเลขในรูปแบบการ์ดที่สวยงามและใช้งานง่าย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

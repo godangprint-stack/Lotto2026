@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Thai", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Mitr", sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-gold: #E8B84B;
+  --color-gold-bright: #F6D374;
+  --color-gold-deep: #A87A1F;
+  --color-red-deep: #7A0F18;
+  --color-red-bright: #E0303A;
+  --color-jade: #2F6E4F;
+  --color-jade-bright: #3F9166;
+}
